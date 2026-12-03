@@ -1,36 +1,28 @@
-# Yashit Arora’s 3D Portfolio
+# Yashit Arora’s Space Portfolio
 
-[![Preview of Yashit Arora’s space-inspired portfolio](https://raw.githubusercontent.com/yashitarora/yashitarora/main/profile-banner.png)](https://yashitarora.github.io/)
+[![Yashit Arora’s space portfolio banner](https://raw.githubusercontent.com/yashitarora/yashitarora/main/profile-banner.png)](https://yashitarora.github.io/)
 
-[Visit the live portfolio](https://yashitarora.github.io/) · [Explore selected projects](https://yashitarora.github.io/#work)
+[Live portfolio](https://yashitarora.github.io/) · [Selected projects](https://yashitarora.github.io/#work)
 
-A space-inspired portfolio for my software engineering and applied ML work at Thapar. The hero draws a procedural planet and orbit in Canvas 2D, with a scroll-responsive camera and an on-page motion control. The page supports reduced-motion preferences and works on mobile.
+My portfolio for software engineering and applied ML placements. It features MeterIQ, MedLens, CampusFind, and CompliScan, with EmotionSense in More work.
 
-## Selected projects
-
-| Project | Focus |
-| --- | --- |
-| [MeterIQ](https://github.com/aarushi2006/MeterIQ) | Smart-meter analytics, React dashboard, forecasts, and investigations |
-| [MedLens](https://github.com/aarushi2006/MedLens) | Collaborative research prototype evaluating logistic regression models across three separate cohorts |
-| CampusFind | Campus lost-and-found with explainable matching and claim tracking |
-| CompliScan | OCR and rule-based checks for packaged-product labels |
+The site adapts the animated black-hole hero, orbital illustration, and skills section from [Sanidhya Kumar Verma’s Space Portfolio](https://github.com/sanidhyy/space-portfolio/tree/72b1d53). The starfield responds to scrolling, and the motion control pauses the starfield and both videos. The page also respects the browser’s reduced-motion setting.
 
 ## Run locally
 
-Open `index.html` directly, or run a local server from the repository root and visit [localhost:8000](http://localhost:8000/).
+From the repository root, start a local server and open [localhost:8000](http://localhost:8000/).
 
 ```sh
 python3 -m http.server 8000
 ```
 
-## Source layout
-
 | File | Purpose |
 | --- | --- |
 | `index.html` | Portfolio content, project links, and page structure |
-| `style.css` | Responsive layout, color palette, and static animation fallback |
-| `motion.js` | Canvas planet, scroll and pointer interactions, and motion controls |
+| `style.css` | Responsive layout, visual styling, and static fallback |
+| `motion.js` | Starfield, video playback, scroll effects, and motion control |
+| `assets/` | Licensed template illustrations, videos, and skill icons |
 
-Built with HTML, CSS, and JavaScript. GitHub Pages serves the site from the repository root on `main`.
+Built with HTML, CSS, and JavaScript. GitHub Pages serves the static files from the root of `main`.
 
-Visual reference: [Space Portfolio by Sanidhya Kumar](https://github.com/sanidhyy/space-portfolio).
+The reference template and its reused assets are credited in the [MIT license](LICENSE).

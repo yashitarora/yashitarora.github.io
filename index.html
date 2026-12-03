@@ -3,53 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080b19">
+  <meta name="theme-color" content="#030014">
   <meta name="description" content="Yashit Arora, Computer Science at Thapar. Software engineering and applied machine learning projects and internship results.">
-  <title>Yashit Arora — Software &amp; Applied ML</title>
+  <title>Yashit Arora | Space Portfolio</title>
   <link rel="stylesheet" href="./style.css">
   <script src="./motion.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <div class="progress" aria-hidden="true"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
   <header class="header">
     <div class="wrap nav-shell">
-      <a class="identity" href="#top"><span class="mark" aria-hidden="true">YA</span> <span>Yashit Arora</span></a>
+      <a class="identity" href="#top"><span class="mark" aria-hidden="true">YA</span><span>Yashit Arora</span></a>
       <nav aria-label="Main navigation">
-        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#work">Projects</a>
         <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
       </nav>
-      <a class="nav-action" href="mailto:arorayashit22@gmail.com">Email me</a>
+      <div class="header-links">
+        <a href="https://github.com/yashitarora">GitHub</a>
+        <a href="https://www.linkedin.com/in/yashit-arora/">LinkedIn</a>
+      </div>
     </div>
   </header>
   <main id="main">
-    <section class="hero wrap" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="overline"><span class="pip"></span> Software engineering · Applied ML</p>
-        <h1 id="hero-title">Yashit<br><em>Arora.</em></h1>
-        <p class="intro">Computer Science at Thapar. I build full-stack applications and applied ML tools for forecasting, research, and real-world workflows.</p>
-        <div class="actions">
-          <a class="button primary" href="#work">Explore my work</a>
-          <a class="button secondary" href="https://github.com/yashitarora">GitHub</a>
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="portal" aria-hidden="true">
+        <video class="portal-video" data-motion-source="./assets/blackhole.webm" muted playsinline loop preload="none"></video>
+      </div>
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="hero-role"><span aria-hidden="true">✦</span> Software engineering and applied ML</p>
+          <h1 id="hero-title">Hi, I’m<br><span class="gradient-text">Yashit Arora.</span></h1>
+          <p class="intro">I study Computer Science at Thapar and build full-stack applications, forecasting systems, and tools that make model results easier to review.</p>
+          <div class="actions">
+            <a class="button primary" href="#work">Explore my projects</a>
+            <a class="button secondary" href="mailto:arorayashit22@gmail.com">Get in touch</a>
+          </div>
         </div>
+        <div class="constellation" aria-hidden="true">
+          <img src="./assets/hero-bg.svg" alt="" width="600" height="600" fetchpriority="high">
+        </div>
+        <button type="button" class="motion" aria-pressed="false" hidden>Pause motion</button>
       </div>
-      <div class="scene" aria-hidden="true">
-        <div class="scene-nebula"></div>
-        <div class="orbit-fallback"></div>
-        <canvas id="orbit"></canvas>
-      </div>
-      <button type="button" class="motion" aria-pressed="false" hidden>Pause motion</button>
     </section>
-    <section class="proof wrap" aria-label="Selected engineering results">
-      <div><strong>6.23<span>%</span></strong><p>NES load forecasting MAPE <small>11.84% baseline</small></p></div>
-      <div><strong>7</strong><p>Models evaluated in MedLens <small>Across three independent research cohorts</small></p></div>
-      <div class="proof-note">Open to software engineering and applied ML internships.</div>
+    <section class="skills section" id="skills" aria-labelledby="skills-title">
+      <div class="skills-space" aria-hidden="true">
+        <video data-motion-source="./assets/skills-bg.webm" muted playsinline loop preload="none"></video>
+      </div>
+      <div class="wrap skills-content" data-reveal>
+        <h2 id="skills-title">Tools I <span class="gradient-text">build with</span></h2>
+        <ul class="skill-list">
+          <li><span class="skill-type" aria-hidden="true">Py</span>Python</li>
+          <li><span class="skill-type" aria-hidden="true">Jv</span>Java</li>
+          <li><img src="./assets/skills/js.png" alt="" width="42" height="42" loading="lazy">JavaScript</li>
+          <li><img src="./assets/skills/react.png" alt="" width="42" height="42" loading="lazy">React</li>
+          <li><img src="./assets/skills/node.png" alt="" width="42" height="42" loading="lazy">Node.js</li>
+          <li><img src="./assets/skills/express.png" alt="" width="42" height="42" loading="lazy">Express</li>
+          <li><img src="./assets/skills/postgresql.png" alt="" width="42" height="42" loading="lazy">PostgreSQL</li>
+          <li><img src="./assets/skills/mongodb.png" alt="" width="42" height="42" loading="lazy">MongoDB</li>
+          <li><img src="./assets/skills/html.png" alt="" width="42" height="42" loading="lazy">HTML</li>
+          <li><img src="./assets/skills/css.png" alt="" width="42" height="42" loading="lazy">CSS</li>
+        </ul>
+      </div>
     </section>
     <section class="wrap section" id="work" aria-labelledby="work-title">
       <div class="section-head" data-reveal>
-        <h2 id="work-title">Selected <em>work</em></h2>
-        <p>Four projects spanning full-stack development, applied ML research, and computer vision.</p>
+        <h2 id="work-title" class="gradient-text">Selected Projects</h2>
+        <p>Full-stack development, applied ML research, and computer vision.</p>
       </div>
       <div class="projects">
         <div class="card-shell" data-reveal>
@@ -119,20 +140,24 @@
         <a href="https://github.com/yashitarora/nlp-emotion-app">View EmotionSense</a>
       </aside>
     </section>
-    <section class="wrap section" id="experience" aria-labelledby="experience-title">
-      <div class="section-head" data-reveal><h2 id="experience-title">Experience</h2></div>
+    <section class="wrap section experience-section" id="experience" aria-labelledby="experience-title">
+      <div class="section-head" data-reveal><h2 id="experience-title" class="gradient-text">Experience</h2></div>
       <article class="experience" data-reveal>
-        <div><p class="overline">Summer 2026</p><h3>AI/ML Intern</h3><p>NES Technology</p></div>
+        <div><p class="overline">Summer 2026</p><h3>AI/ML Intern</h3><p>NES Technologies Pvt Ltd</p></div>
         <div><p>I used lag, rolling-window, and weather features to reduce short-term load forecasting MAPE from 11.84% to 6.23%. I used time-ordered validation and adaptive holdouts to evaluate shorter time series.</p><p>I also built an anomaly review workflow using event duration and co-occurrence in DLMS/COSEM logs to prioritize smart-meter events for review.</p></div>
       </article>
+
     </section>
   </main>
-  <footer class="wrap footer" id="contact">
-    <div><h2>Get in <em>touch</em></h2><p>Software engineering &amp; applied ML internships</p></div>
-    <div class="footer-links">
-      <a href="mailto:arorayashit22@gmail.com">Email</a>
-      <a href="https://github.com/yashitarora">GitHub</a>
-      <a href="https://www.linkedin.com/in/yashit-arora/">LinkedIn</a>
+  <footer class="footer" id="contact">
+    <div class="wrap footer-content">
+      <div><h2>Get in touch</h2><p>Open to software engineering and applied ML internships.</p></div>
+      <div class="footer-links">
+        <a href="mailto:arorayashit22@gmail.com">Email</a>
+        <a href="https://github.com/yashitarora">GitHub</a>
+        <a href="https://www.linkedin.com/in/yashit-arora/">LinkedIn</a>
+        <a href="https://github.com/yashitarora/yashitarora.github.io">Site source</a>
+      </div>
     </div>
   </footer>
 </body>
