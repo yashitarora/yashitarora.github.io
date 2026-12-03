@@ -1,1133 +1,139 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Yashit Arora | AI/ML Engineer</title>
-
-    <meta name="description"
-          content="Yashit Arora - Computer Science student, AI/ML Engineer and Machine Learning Intern at NES Technologies.">
-
-    <style>
-
-        /* =========================
-           RESET
-        ========================== */
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            font-family: Inter, -apple-system, BlinkMacSystemFont,
-                         "Segoe UI", Roboto, sans-serif;
-
-            background: #080c16;
-            color: #f5f7fb;
-            line-height: 1.6;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-        }
-
-        .container {
-            width: min(1100px, 90%);
-            margin: auto;
-        }
-
-
-        /* =========================
-           NAVBAR
-        ========================== */
-
-        nav {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-
-            z-index: 1000;
-
-            background: rgba(8, 12, 22, 0.85);
-            backdrop-filter: blur(15px);
-
-            border-bottom: 1px solid #1c2538;
-        }
-
-        .nav-container {
-            height: 70px;
-
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 22px;
-            font-weight: 800;
-        }
-
-        .logo span {
-            color: #5ee7ff;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 28px;
-
-            list-style: none;
-        }
-
-        .nav-links a {
-            color: #aab4ca;
-            font-size: 14px;
-
-            transition: 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: white;
-        }
-
-
-        /* =========================
-           HERO
-        ========================== */
-
-        .hero {
-            min-height: 100vh;
-
-            display: flex;
-            align-items: center;
-
-            padding-top: 70px;
-
-            background:
-                radial-gradient(
-                    circle at 80% 20%,
-                    rgba(43, 93, 150, 0.35),
-                    transparent 35%
-                ),
-
-                radial-gradient(
-                    circle at 10% 80%,
-                    rgba(22, 105, 116, 0.25),
-                    transparent 30%
-                );
-        }
-
-        .hero-content {
-            max-width: 850px;
-        }
-
-        .tagline {
-            color: #5ee7ff;
-
-            font-size: 14px;
-            font-weight: 700;
-
-            letter-spacing: 2px;
-            text-transform: uppercase;
-
-            margin-bottom: 18px;
-        }
-
-        .hero h1 {
-            font-size: clamp(45px, 7vw, 78px);
-
-            line-height: 1.05;
-
-            margin-bottom: 22px;
-        }
-
-        .hero h1 span {
-            color: #5ee7ff;
-        }
-
-        .hero-description {
-            max-width: 750px;
-
-            color: #aeb8cc;
-
-            font-size: 19px;
-
-            margin-bottom: 30px;
-        }
-
-        .buttons {
-            display: flex;
-            gap: 14px;
-
-            flex-wrap: wrap;
-        }
-
-        .btn {
-            padding: 12px 20px;
-
-            border-radius: 10px;
-
-            border: 1px solid #303c56;
-
-            background: #111827;
-
-            font-weight: 700;
-
-            transition: 0.3s;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-            border-color: #5ee7ff;
-        }
-
-        .btn-primary {
-            background: #5ee7ff;
-            color: #071019;
-
-            border-color: #5ee7ff;
-        }
-
-
-        /* =========================
-           SECTIONS
-        ========================== */
-
-        section {
-            padding: 100px 0;
-
-            border-bottom: 1px solid #182136;
-        }
-
-        .section-title {
-            font-size: 36px;
-
-            margin-bottom: 10px;
-        }
-
-        .section-subtitle {
-            color: #8f9bb4;
-
-            margin-bottom: 35px;
-        }
-
-
-        /* =========================
-           ABOUT
-        ========================== */
-
-        .about-grid {
-            display: grid;
-
-            grid-template-columns: 1fr 1fr;
-
-            gap: 25px;
-        }
-
-        .card {
-            background: #0e1525;
-
-            border: 1px solid #202b42;
-
-            border-radius: 16px;
-
-            padding: 28px;
-
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-4px);
-
-            border-color: #344767;
-        }
-
-        .card h3 {
-            margin-bottom: 10px;
-
-            font-size: 20px;
-        }
-
-        .card p {
-            color: #9eabc2;
-        }
-
-
-        /* =========================
-           EXPERIENCE
-        ========================== */
-
-        .timeline {
-            border-left: 2px solid #30415e;
-
-            padding-left: 28px;
-        }
-
-        .experience {
-            position: relative;
-        }
-
-        .experience::before {
-            content: "";
-
-            position: absolute;
-
-            left: -36px;
-            top: 7px;
-
-            width: 12px;
-            height: 12px;
-
-            background: #5ee7ff;
-
-            border-radius: 50%;
-        }
-
-        .experience h3 {
-            font-size: 22px;
-        }
-
-        .experience .date {
-            color: #5ee7ff;
-
-            font-size: 14px;
-
-            margin: 4px 0 14px;
-        }
-
-        .experience p {
-            color: #9eabc2;
-
-            max-width: 800px;
-        }
-
-
-        /* =========================
-           PROJECTS
-        ========================== */
-
-        .projects-grid {
-            display: grid;
-
-            grid-template-columns:
-                repeat(2, minmax(0, 1fr));
-
-            gap: 22px;
-        }
-
-        .project {
-            display: flex;
-
-            flex-direction: column;
-        }
-
-        .project-icon {
-            font-size: 28px;
-
-            margin-bottom: 10px;
-        }
-
-        .project h3 {
-            font-size: 21px;
-
-            margin-bottom: 10px;
-        }
-
-        .project p {
-            color: #9eabc2;
-
-            flex-grow: 1;
-        }
-
-        .tags {
-            margin-top: 18px;
-        }
-
-        .tag {
-            display: inline-block;
-
-            padding: 5px 10px;
-
-            margin: 4px 4px 0 0;
-
-            border-radius: 20px;
-
-            border: 1px solid #2d3b57;
-
-            color: #b8c5dc;
-
-            font-size: 12px;
-        }
-
-        .project-link {
-            display: inline-block;
-
-            margin-top: 20px;
-
-            color: #5ee7ff;
-
-            font-weight: 700;
-        }
-
-
-        /* =========================
-           SKILLS
-        ========================== */
-
-        .skills {
-            display: flex;
-
-            flex-wrap: wrap;
-
-            gap: 10px;
-        }
-
-        .skill {
-            padding: 9px 14px;
-
-            background: #10192b;
-
-            border: 1px solid #283650;
-
-            border-radius: 9px;
-
-            color: #d7dfef;
-
-            font-size: 14px;
-        }
-
-
-        /* =========================
-           CONTACT
-        ========================== */
-
-        .contact-box {
-            text-align: center;
-
-            max-width: 700px;
-
-            margin: auto;
-        }
-
-        .contact-box p {
-            color: #9eabc2;
-
-            margin: 15px 0 25px;
-        }
-
-        .contact-links {
-            display: flex;
-
-            justify-content: center;
-
-            gap: 20px;
-
-            flex-wrap: wrap;
-        }
-
-        .contact-links a {
-            color: #5ee7ff;
-
-            font-weight: 700;
-        }
-
-
-        /* =========================
-           FOOTER
-        ========================== */
-
-        footer {
-            padding: 30px 0;
-
-            text-align: center;
-
-            color: #6f7b94;
-
-            font-size: 14px;
-        }
-
-
-        /* =========================
-           MOBILE
-        ========================== */
-
-        @media (max-width: 750px) {
-
-            .nav-links {
-                display: none;
-            }
-
-            .hero {
-                padding-top: 100px;
-            }
-
-            .hero h1 {
-                font-size: 48px;
-            }
-
-            .hero-description {
-                font-size: 17px;
-            }
-
-            .about-grid,
-            .projects-grid {
-                grid-template-columns: 1fr;
-            }
-
-            section {
-                padding: 75px 0;
-            }
-        }
-
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b19">
+  <meta name="description" content="Yashit Arora, Computer Science at Thapar. Software engineering and applied machine learning projects and internship results.">
+  <title>Yashit Arora — Software &amp; Applied ML</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./motion.js" defer></script>
 </head>
-
-
 <body>
-
-
-<!-- =========================
-     NAVIGATION
-========================== -->
-
-<nav>
-
-    <div class="container nav-container">
-
-        <a href="#" class="logo">
-            Yashit<span>.</span>
-        </a>
-
-        <ul class="nav-links">
-
-            <li>
-                <a href="#about">About</a>
-            </li>
-
-            <li>
-                <a href="#experience">Experience</a>
-            </li>
-
-            <li>
-                <a href="#projects">Projects</a>
-            </li>
-
-            <li>
-                <a href="#skills">Skills</a>
-            </li>
-
-            <li>
-                <a href="#contact">Contact</a>
-            </li>
-
-        </ul>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="header">
+    <div class="wrap nav-shell">
+      <a class="identity" href="#top"><span class="mark" aria-hidden="true">YA</span> <span>Yashit Arora</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-action" href="mailto:arorayashit22@gmail.com">Email me</a>
     </div>
-
-</nav>
-
-
-
-<!-- =========================
-     HERO
-========================== -->
-
-<section class="hero">
-
-    <div class="container">
-
-        <div class="hero-content">
-
-            <div class="tagline">
-                AI/ML Engineer • Computer Science Student
-            </div>
-
-            <h1>
-                Hi, I'm <span>Yashit Arora.</span>
-            </h1>
-
-            <p class="hero-description">
-
-                I build machine learning solutions that turn
-                real-world data into useful predictions and insights.
-
-                Currently working as a Machine Learning Intern at
-                NES Technologies while pursuing B.Tech in Computer
-                Science at Thapar Institute of Engineering &
-                Technology.
-
-            </p>
-
-
-            <div class="buttons">
-
-                <a
-                    href="#projects"
-                    class="btn btn-primary">
-                    View My Projects
-                </a>
-
-                <a
-                    href="https://github.com/yashitarora"
-                    target="_blank"
-                    class="btn">
-                    GitHub
-                </a>
-
-                <a
-                    href="https://www.linkedin.com/in/yashit-arora-75977328a"
-                    target="_blank"
-                    class="btn">
-                    LinkedIn
-                </a>
-
-            </div>
-
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="overline"><span class="pip"></span> Software engineering · Applied ML</p>
+        <h1 id="hero-title">Yashit<br><em>Arora.</em></h1>
+        <p class="intro">Computer Science at Thapar. I build full-stack applications and applied ML tools for forecasting, research, and real-world workflows.</p>
+        <div class="actions">
+          <a class="button primary" href="#work">Explore my work</a>
+          <a class="button secondary" href="https://github.com/yashitarora">GitHub</a>
         </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================
-     ABOUT
-========================== -->
-
-<section id="about">
-
-    <div class="container">
-
-        <h2 class="section-title">
-            About Me
-        </h2>
-
-        <p class="section-subtitle">
-            A little bit about who I am and what I work on.
-        </p>
-
-
-        <div class="about-grid">
-
-
-            <div class="card">
-
-                <h3>
-                    🎓 Education
-                </h3>
-
-                <p>
-
-                    B.Tech in Computer Science
-
-                    <br><br>
-
-                    Thapar Institute of Engineering
-                    & Technology
-
-                    <br>
-
-                    2024 – 2028
-
-                </p>
-
+      </div>
+      <div class="scene" aria-hidden="true">
+        <div class="scene-nebula"></div>
+        <div class="orbit-fallback"></div>
+        <canvas id="orbit"></canvas>
+      </div>
+      <button type="button" class="motion" aria-pressed="false" hidden>Pause motion</button>
+    </section>
+    <section class="proof wrap" aria-label="Selected engineering results">
+      <div><strong>6.23<span>%</span></strong><p>NES load forecasting MAPE <small>11.84% baseline</small></p></div>
+      <div><strong>7</strong><p>Models evaluated in MedLens <small>Across three independent research cohorts</small></p></div>
+      <div class="proof-note">Open to software engineering and applied ML internships.</div>
+    </section>
+    <section class="wrap section" id="work" aria-labelledby="work-title">
+      <div class="section-head" data-reveal>
+        <h2 id="work-title">Selected <em>work</em></h2>
+        <p>Four projects spanning full-stack development, applied ML research, and computer vision.</p>
+      </div>
+      <div class="projects">
+        <div class="card-shell" data-reveal>
+          <article class="card">
+            <figure class="graphic meter" role="img" aria-label="Illustration of a smart-meter analytics display">
+              <div class="graphic-grid" aria-hidden="true"></div>
+              <div class="meter-bars" aria-hidden="true"><i style="--h:25%"></i><i style="--h:43%"></i><i style="--h:34%"></i><i style="--h:52%"></i><i style="--h:45%"></i><i style="--h:63%"></i><i style="--h:75%"></i><i style="--h:56%"></i><i style="--h:78%"></i><i style="--h:89%"></i><i style="--h:69%"></i><i style="--h:91%"></i></div>
+            </figure>
+            <div class="card-copy">
+              <p class="overline">Full-stack analytics · Team project</p>
+              <h3>MeterIQ</h3>
+              <p>Worked on the React dashboard, API integration, and case assignment for a smart-meter analytics platform that combines consumption trends, anomaly detection, and load forecasting.</p>
+              <p class="stack">React · Express · MongoDB · FastAPI</p>
+              <a href="https://github.com/aarushi2006/MeterIQ">View MeterIQ on GitHub</a>
             </div>
-
-
-            <div class="card">
-
-                <h3>
-                    🎯 Current Focus
-                </h3>
-
-                <p>
-
-                    Machine Learning, anomaly detection,
-                    predictive analytics, time-series analysis,
-                    deep learning and MLOps.
-
-                </p>
-
-            </div>
-
-
-            <div class="card">
-
-                <h3>
-                    💡 What I Like Building
-                </h3>
-
-                <p>
-
-                    Data-driven applications, ML models,
-                    predictive systems, intelligent automation
-                    and backend-powered applications.
-
-                </p>
-
-            </div>
-
-
-            <div class="card">
-
-                <h3>
-                    📊 Problem Solving
-                </h3>
-
-                <p>
-
-                    I regularly practice Data Structures &
-                    Algorithms and competitive programming,
-                    mainly using C++.
-
-                </p>
-
-            </div>
-
-
+          </article>
         </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================
-     EXPERIENCE
-========================== -->
-
-<section id="experience">
-
-    <div class="container">
-
-        <h2 class="section-title">
-            Experience
-        </h2>
-
-        <p class="section-subtitle">
-            My professional experience.
-        </p>
-
-
-        <div class="timeline">
-
-            <div class="experience">
-
-                <h3>
-                    Machine Learning Intern
-                    — NES Technologies
-                </h3>
-
-                <div class="date">
-                    AI/ML • Predictive Analytics
-                </div>
-
-                <p>
-
-                    Working on machine learning solutions using
-                    real-world datasets.
-
-                    <br><br>
-
-                    Current work includes theft anomaly detection,
-                    predictive analytics, data preprocessing,
-                    feature engineering and ML model development.
-
-                </p>
-
+        <div class="card-shell" data-reveal>
+          <article class="card">
+            <figure class="graphic research" role="img" aria-label="Illustration of three separate research cohorts">
+              <div class="graphic-grid" aria-hidden="true"></div>
+              <div class="cohorts" aria-hidden="true"><span>VitalDB</span><span>KAT-AKI</span><span>CRRT</span></div>
+            </figure>
+            <div class="card-copy">
+              <p class="overline">Applied ML · Research collaboration</p>
+              <h3>MedLens</h3>
+              <p>Collaborated on an undergraduate research prototype that evaluates seven independent logistic-regression models across three separate cohorts for acute kidney injury and related outcomes.</p>
+              <p class="stack">Python · scikit-learn · Streamlit</p>
+              <a href="https://github.com/aarushi2006/MedLens">View MedLens on GitHub</a>
             </div>
-
+          </article>
         </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================
-     PROJECTS
-========================== -->
-
-<section id="projects">
-
-    <div class="container">
-
-        <h2 class="section-title">
-            Featured Projects
-        </h2>
-
-        <p class="section-subtitle">
-            Some of the projects I've worked on.
-        </p>
-
-
-        <div class="projects-grid">
-
-
-            <!-- PROJECT 1 -->
-
-            <div class="card project">
-
-                <div class="project-icon">
-                    🛩️
-                </div>
-
-                <h3>
-                    Aircraft Engine RUL Prediction
-                </h3>
-
-                <p>
-
-                    A predictive maintenance system designed
-                    to estimate the Remaining Useful Life (RUL)
-                    of aircraft engines using the NASA CMAPSS
-                    dataset.
-
-                    <br><br>
-
-                    The project uses feature engineering,
-                    lag features, rolling statistics and
-                    machine learning models.
-
-                </p>
-
-
-                <div class="tags">
-
-                    <span class="tag">Python</span>
-
-                    <span class="tag">
-                        Machine Learning
-                    </span>
-
-                    <span class="tag">
-                        Time Series
-                    </span>
-
-                    <span class="tag">
-                        Predictive Analytics
-                    </span>
-
-                </div>
-
-
-                <a
-                    href="https://github.com/yashitarora/RUL_AIRCRAFT_ENGINE_PREDICITION"
-                    target="_blank"
-                    class="project-link">
-
-                    View on GitHub →
-
-                </a>
-
+        <div class="card-shell" data-reveal>
+          <article class="card">
+            <figure class="graphic campus" role="img" aria-label="Illustration of a campus lost-and-found workflow">
+              <div class="graphic-grid" aria-hidden="true"></div>
+              <div class="schema" aria-hidden="true"><span>Report</span><i></i><span>Match</span><i></i><span>Claim</span></div>
+            </figure>
+            <div class="card-copy">
+              <p class="overline">Full-stack software · Independent project</p>
+              <h3>CampusFind</h3>
+              <p>Built a campus lost-and-found app with photo reports, explainable match suggestions, and a claim workflow for recovering items.</p>
+              <p class="stack">Java · Spring Boot · PostgreSQL</p>
             </div>
-
-
-
-            <!-- PROJECT 2 -->
-
-            <div class="card project">
-
-                <div class="project-icon">
-                    🏢
-                </div>
-
-                <h3>
-                    Smart Building Energy Prediction
-                </h3>
-
-                <p>
-
-                    An energy analytics project focused on
-                    understanding building energy consumption
-                    patterns using machine learning and
-                    statistical techniques.
-
-                    <br><br>
-
-                    Includes clustering, PCA and exploratory
-                    analysis.
-
-                </p>
-
-
-                <div class="tags">
-
-                    <span class="tag">Python</span>
-
-                    <span class="tag">Pandas</span>
-
-                    <span class="tag">K-Means</span>
-
-                    <span class="tag">PCA</span>
-
-                </div>
-
-
-                <a
-                    href="https://github.com/yashitarora/SMART-BIULDINGS_ENERGY_USAGE"
-                    target="_blank"
-                    class="project-link">
-
-                    View on GitHub →
-
-                </a>
-
-            </div>
-
-
-
-            <!-- PROJECT 3 -->
-
-            <div class="card project">
-
-                <div class="project-icon">
-                    📜
-                </div>
-
-                <h3>
-                    Certificate Management System
-                </h3>
-
-                <p>
-
-                    A database management system for storing,
-                    managing and verifying student certificates.
-
-                    <br><br>
-
-                    The project demonstrates database design,
-                    CRUD operations and SQL/PLSQL concepts.
-
-                </p>
-
-
-                <div class="tags">
-
-                    <span class="tag">SQL</span>
-
-                    <span class="tag">DBMS</span>
-
-                    <span class="tag">PL/SQL</span>
-
-                </div>
-
-
-                <a
-                    href="https://github.com/yashitarora/DBMS-CERTIFICATE-MANAGEMENT"
-                    target="_blank"
-                    class="project-link">
-
-                    View on GitHub →
-
-                </a>
-
-            </div>
-
-
-
-            <!-- PROJECT 4 -->
-
-            <div class="card project">
-
-                <div class="project-icon">
-                    🤖
-                </div>
-
-                <h3>
-                    JARVIS AI Assistant
-                </h3>
-
-                <p>
-
-                    A personal AI assistant built with Python
-                    that enables voice-based interaction and
-                    automation.
-
-                    <br><br>
-
-                    The project explores speech recognition,
-                    voice commands and AI-powered interaction.
-
-                </p>
-
-
-                <div class="tags">
-
-                    <span class="tag">Python</span>
-
-                    <span class="tag">AI</span>
-
-                    <span class="tag">Automation</span>
-
-                    <span class="tag">Voice Assistant</span>
-
-                </div>
-
-
-                <a
-                    href="https://github.com/yashitarora/JARVIS-AI"
-                    target="_blank"
-                    class="project-link">
-
-                    View on GitHub →
-
-                </a>
-
-            </div>
-
-
+          </article>
         </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================
-     SKILLS
-========================== -->
-
-<section id="skills">
-
-    <div class="container">
-
-        <h2 class="section-title">
-            Skills
-        </h2>
-
-        <p class="section-subtitle">
-            Technologies and areas I work with.
-        </p>
-
-
-        <div class="skills">
-
-            <span class="skill">Python</span>
-
-            <span class="skill">C++</span>
-
-            <span class="skill">Java</span>
-
-            <span class="skill">SQL</span>
-
-            <span class="skill">Data Structures & Algorithms</span>
-
-            <span class="skill">Machine Learning</span>
-
-            <span class="skill">Deep Learning</span>
-
-            <span class="skill">Time-Series Analysis</span>
-
-            <span class="skill">Anomaly Detection</span>
-
-            <span class="skill">Predictive Analytics</span>
-
-            <span class="skill">Feature Engineering</span>
-
-            <span class="skill">Pandas</span>
-
-            <span class="skill">NumPy</span>
-
-            <span class="skill">Scikit-learn</span>
-
-            <span class="skill">Git & GitHub</span>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-
-<!-- =========================
-     CONTACT
-========================== -->
-
-<section id="contact">
-
-    <div class="container">
-
-        <div class="contact-box">
-
-            <h2 class="section-title">
-                Let's Connect
-            </h2>
-
-            <p>
-
-                I'm always interested in learning,
-                collaborating and working on interesting
-                technology and machine learning projects.
-
-            </p>
-
-
-            <div class="contact-links">
-
-                <a
-                    href="mailto:arorayashit22@gmail.com">
-
-                    Email
-
-                </a>
-
-
-                <a
-                    href="https://www.linkedin.com/in/yashit-arora-75977328a"
-                    target="_blank">
-
-                    LinkedIn
-
-                </a>
-
-
-                <a
-                    href="https://github.com/yashitarora"
-                    target="_blank">
-
-                    GitHub
-
-                </a>
-
+        <div class="card-shell" data-reveal>
+          <article class="card">
+            <figure class="graphic scan" role="img" aria-label="Illustration of an OCR scan finding fields on a product label">
+              <div class="graphic-grid" aria-hidden="true"></div>
+              <div class="scan-label" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+            </figure>
+            <div class="card-copy">
+              <p class="overline">Computer vision · Independent project</p>
+              <h3>CompliScan</h3>
+              <p>Built an OCR workflow to extract required declarations from packaged-product labels, including MRP and net quantity. Added evidence views for manual review when a field needs verification.</p>
+              <p class="stack">PaddleOCR · Computer vision · Rule-based validation</p>
             </div>
-
+          </article>
         </div>
-
+      </div>
+      <aside class="more-work" aria-labelledby="more-title" data-reveal>
+        <div>
+          <h3 id="more-title">More work</h3>
+          <p><strong>EmotionSense</strong> · Six-class text classification with 86.38% test accuracy and 0.8144 macro F1.</p>
+        </div>
+        <a href="https://github.com/yashitarora/nlp-emotion-app">View EmotionSense</a>
+      </aside>
+    </section>
+    <section class="wrap section" id="experience" aria-labelledby="experience-title">
+      <div class="section-head" data-reveal><h2 id="experience-title">Experience</h2></div>
+      <article class="experience" data-reveal>
+        <div><p class="overline">Summer 2026</p><h3>AI/ML Intern</h3><p>NES Technology</p></div>
+        <div><p>I used lag, rolling-window, and weather features to reduce short-term load forecasting MAPE from 11.84% to 6.23%. I used time-ordered validation and adaptive holdouts to evaluate shorter time series.</p><p>I also built an anomaly review workflow using event duration and co-occurrence in DLMS/COSEM logs to prioritize smart-meter events for review.</p></div>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap footer" id="contact">
+    <div><h2>Get in <em>touch</em></h2><p>Software engineering &amp; applied ML internships</p></div>
+    <div class="footer-links">
+      <a href="mailto:arorayashit22@gmail.com">Email</a>
+      <a href="https://github.com/yashitarora">GitHub</a>
+      <a href="https://www.linkedin.com/in/yashit-arora/">LinkedIn</a>
     </div>
-
-</section>
-
-
-
-<!-- =========================
-     FOOTER
-========================== -->
-
-<footer>
-
-    <div class="container">
-
-        © 2026 Yashit Arora.
-        Built with HTML & CSS.
-
-    </div>
-
-</footer>
-
-
+  </footer>
 </body>
 </html>
