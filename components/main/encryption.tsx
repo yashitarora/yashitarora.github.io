@@ -52,7 +52,7 @@ export const Encryption = () => {
       </div>
 
       <div className="absolute inset-x-0 -z-10 flex w-full justify-center" aria-hidden="true">
-        <MotionVideo src="/videos/encryption-bg.webm" className="h-auto w-full" />
+        <MotionVideo src="/videos/encryption-bg.webm" className="aspect-video h-auto w-full" />
       </div>
     </section>
   );

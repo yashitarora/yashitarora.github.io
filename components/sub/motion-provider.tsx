@@ -27,30 +27,32 @@ export function MotionToggle() {
   );
 }
 
-export function MotionVideo({ src, className, eager = false }: { src: string; className?: string; eager?: boolean }) {
+export function MotionVideo({ src, className }: { src: string; className?: string }) {
   const { enabled, reduced } = usePortfolioMotion();
   const ref = useRef<HTMLVideoElement>(null);
+
   useEffect(() => {
     const video = ref.current;
     if (!video || !enabled) return;
-    if (eager) {
-      if (!video.hasAttribute("src")) video.src = src;
-      void video.play().catch(() => {});
-      return () => video.pause();
-    }
+
     const playback = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) {
+      if (entry.isIntersecting) {
+        void video.play().catch(() => {});
+      } else {
         video.pause();
-        return;
       }
-      if (!video.hasAttribute("src")) video.src = src;
-      void video.play().catch(() => {});
     });
     playback.observe(video);
+
     return () => {
       playback.disconnect();
       video.pause();
     };
-  }, [eager, enabled, src]);
-  return <video ref={ref} className={className} muted loop playsInline preload="none" hidden={reduced} aria-hidden="true" />;
+  }, [enabled]);
+
+  return (
+    <video ref={ref} className={className} muted loop playsInline preload="metadata" hidden={reduced} aria-hidden="true">
+      {!reduced && <source src={src} type="video/webm" />}
+    </video>
+  );
 }

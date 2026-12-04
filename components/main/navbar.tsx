@@ -20,17 +20,17 @@ export const Navbar = () => {
           <Image
             src="/logo.png"
             alt=""
-            width={54}
-            height={54}
+            width={70}
+            height={70}
             draggable={false}
-            className="cursor-pointer"
+            className="w-[54px] cursor-pointer md:w-[70px]"
           />
-          <div className="ml-[10px] font-semibold text-gray-300">{PROFILE.name}</div>
+          <div className="ml-[10px] text-gray-300">{PROFILE.name}</div>
         </Link>
 
         {/* Web Navbar */}
-        <div className="hidden md:flex w-[500px] h-full flex-row items-center justify-between md:mr-20">
-          <div className="flex items-center justify-between w-full h-auto border border-[rgba(112,66,248,0.38)] bg-[rgba(3,0,20,0.37)] mr-[15px] px-[20px] py-[10px] rounded-full text-gray-200">
+        <div className="hidden md:flex w-[500px] h-full flex-row items-center justify-between md:mr-4 lg:absolute lg:left-[calc(50%-19.5px)] lg:mr-0 lg:-translate-x-1/2">
+          <div className="flex items-center justify-between w-full h-auto border border-[#7042f81a] bg-[#0300145e] mr-[15px] px-[20px] py-[10px] rounded-full text-gray-200">
             {NAV_LINKS.map((link) => (
               <Link
                 key={link.title}
@@ -54,7 +54,7 @@ export const Navbar = () => {
         </div>
 
         {/* Social Icons (Web) */}
-        <div className="hidden md:flex flex-row gap-5">
+        <div className="hidden shrink-0 md:flex flex-row gap-5">
           {SOCIALS.map(({ link, name, icon: Icon }) => (
             <Link
               href={link}

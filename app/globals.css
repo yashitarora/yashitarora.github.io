@@ -67,13 +67,11 @@ html {
   scroll-behavior: smooth;
 }
 
-html { scroll-padding-top: 5rem; }
-body { font-family: Inter, "Avenir Next", "Segoe UI", system-ui, sans-serif; }
+#main, #work, #experience, .project-card { scroll-margin-top: 5rem; }
 a:focus-visible, button:focus-visible { outline: 2px solid #d6c3ff; outline-offset: 4px; }
 .skip-link { position: fixed; top: .5rem; left: .5rem; z-index: 70; transform: translateY(-150%); padding: .55rem 1rem; color: #030014; background: white; }
 .skip-link:focus { transform: translateY(0); }
 .stars-backdrop { position: fixed; inset: 0; z-index: -10; pointer-events: none; }
-.project-image { aspect-ratio: 720 / 350; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
