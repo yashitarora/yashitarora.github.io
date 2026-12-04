@@ -1,28 +1,32 @@
 # Yashit Arora’s Space Portfolio
 
-[![Yashit Arora’s space portfolio banner](https://raw.githubusercontent.com/yashitarora/yashitarora/main/profile-banner.png)](https://yashitarora.github.io/)
+[View the live portfolio](https://yashitarora.github.io/) · [Selected projects](https://yashitarora.github.io/#work)
 
-[Live portfolio](https://yashitarora.github.io/) · [Selected projects](https://yashitarora.github.io/#work)
+A Next.js portfolio for my software engineering and applied ML work. The site uses the App Router, Three.js through React Three Fiber for the animated starfield, and Framer Motion for the template’s section animations.
 
-My portfolio for software engineering and applied ML placements. It features MeterIQ, MedLens, CampusFind, and CompliScan, with EmotionSense in More work.
-
-The site adapts the animated black-hole hero, orbital illustration, and skills section from [Sanidhya Kumar Verma’s Space Portfolio](https://github.com/sanidhyy/space-portfolio/tree/72b1d53). The starfield responds to scrolling, and the motion control pauses the starfield and both videos. The page also respects the browser’s reduced-motion setting.
+| Project | Focus |
+| --- | --- |
+| [MeterIQ](https://github.com/aarushi2006/MeterIQ) | Smart-meter analytics, load forecasting, and investigations |
+| [MedLens](https://github.com/aarushi2006/MedLens) | Applied ML research prototype evaluating seven independent models across three cohorts |
+| CampusFind | Campus lost-and-found with explainable matching and claim tracking |
+| CompliScan | OCR and rule-based checks for packaged-product labels |
 
 ## Run locally
 
-From the repository root, start a local server and open [localhost:8000](http://localhost:8000/).
+Use Node.js 24 and pnpm 11.25.0.
 
 ```sh
-python3 -m http.server 8000
+pnpm install --frozen-lockfile --ignore-scripts
+pnpm dev
 ```
 
-| File | Purpose |
+Open [localhost:3000](http://localhost:3000/). Run `pnpm build` to export the production site to `out/`. The Pages workflow publishes that directory for each push to `main`.
+
+| Directory | Purpose |
 | --- | --- |
-| `index.html` | Portfolio content, project links, and page structure |
-| `style.css` | Responsive layout, visual styling, and static fallback |
-| `motion.js` | Starfield, video playback, scroll effects, and motion control |
-| `assets/` | Licensed template illustrations, videos, and skill icons |
+| `app/` | Next.js App Router entry points and global styles |
+| `components/` | Adapted template sections, starfield, cards, and motion controls |
+| `constants/` and `config/` | Project content, navigation, and site metadata |
+| `public/` | Project illustrations and template artwork |
 
-Built with HTML, CSS, and JavaScript. GitHub Pages serves the static files from the root of `main`.
-
-The reference template and its reused assets are credited in the [MIT license](LICENSE).
+Adapted from [Space Portfolio by Sanidhya Kumar Verma](https://github.com/sanidhyy/space-portfolio/tree/72b1d53402ba392fb0d2869445b01b18599aecf3). The original copyright and [MIT license](LICENSE) are included.

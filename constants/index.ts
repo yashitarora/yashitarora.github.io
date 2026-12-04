@@ -1,0 +1,82 @@
+import { RxGithubLogo, RxLinkedinLogo } from "react-icons/rx";
+
+export const PROFILE = {
+  name: "Yashit Arora",
+  portfolio: "https://yashitarora.github.io/",
+  github: "https://github.com/yashitarora",
+  linkedin: "https://www.linkedin.com/in/yashit-arora/",
+  email: "mailto:arorayashit22@gmail.com",
+  sourceCode: "https://github.com/yashitarora/yashitarora.github.io",
+} as const;
+
+export const NAV_LINKS = [
+  { title: "About", link: "#about-me" },
+  { title: "Skills", link: "#skills" },
+  { title: "Projects", link: "#work" },
+  { title: "Experience", link: "#experience" },
+] as const;
+
+export const SOCIALS = [
+  { name: "GitHub", icon: RxGithubLogo, link: PROFILE.github },
+  { name: "LinkedIn", icon: RxLinkedinLogo, link: PROFILE.linkedin },
+] as const;
+
+export const SKILL_DATA = [
+  { name: "Python", abbreviation: "Py" },
+  { name: "Java", abbreviation: "Jv" },
+  { name: "JavaScript", image: "js.png" },
+  { name: "React", image: "react.png" },
+  { name: "Node.js", image: "node.png" },
+  { name: "Express", image: "express.png" },
+  { name: "PostgreSQL", image: "postgresql.png" },
+  { name: "MongoDB", image: "mongodb.png" },
+  { name: "Spring Boot", abbreviation: "SB" },
+  { name: "scikit-learn", abbreviation: "ML" },
+];
+
+export type PortfolioProject = {
+  title: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+  category: string;
+  stack: string;
+  link?: string;
+};
+
+export const PROJECTS: readonly PortfolioProject[] = [
+  {
+    title: "MeterIQ",
+    category: "Full-stack analytics · Team project",
+    description: "Worked on the React dashboard, API integration, and case assignment for a smart-meter analytics platform that combines consumption trends, anomaly detection, and load forecasting.",
+    stack: "React · Express · MongoDB · FastAPI",
+    image: "/projects/meteriq.png",
+    imageAlt: "Illustration of smart-meter usage bars",
+    link: "https://github.com/aarushi2006/MeterIQ",
+  },
+  {
+    title: "MedLens",
+    category: "Applied ML · Research collaboration",
+    description: "Collaborated on a research prototype that evaluated seven independent logistic regression models for kidney injury and related outcomes across three separate cohorts.",
+    stack: "Python · scikit-learn · Streamlit",
+    image: "/projects/medlens.png",
+    imageAlt: "Illustration of three independent research cohorts",
+    link: "https://github.com/aarushi2006/MedLens",
+  },
+  {
+    title: "CampusFind",
+    category: "Full-stack software · Independent project",
+    description: "Built a campus lost-and-found app with photo reports, explainable matching, and claim tracking. Added a workflow for staff to review claims and record item handovers.",
+    stack: "Java · Spring Boot · PostgreSQL",
+    image: "/projects/campusfind.png",
+    imageAlt: "Illustration of a report, match, and claim workflow",
+  },
+  {
+    title: "CompliScan",
+    category: "Computer vision · Independent project",
+    description: "Built an OCR workflow to extract required packaged-product declarations, including maximum retail price and net quantity. Added rules and evidence views for manual review.",
+    stack: "PaddleOCR · Computer vision · Rule-based validation",
+    image: "/projects/compliscan.png",
+    imageAlt: "Illustration of a scanner reading a package label",
+  },
+];
