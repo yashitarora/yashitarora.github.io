@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try CampusFind’s lost-and-found matching and staff claim workflow with fictional examples.">
+  <title>CampusFind Interactive Demo | Yashit Arora</title>
+  <link rel="stylesheet" href="./demo.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <main>
+    <nav><a href="/#campusfind">← Back to portfolio</a><a href="./ci-result.txt">CI run summary</a></nav>
+    <h1>CampusFind interactive demo</h1>
+    <p class="intro">Try report matching and staff claim approvals with fictional campus reports. This browser demo uses illustrative match scores and resets on refresh.</p>
+    <div class="panels">
+      <section aria-labelledby="matching-title">
+        <h2 id="matching-title">Find a match</h2>
+        <label for="report">Choose a lost report</label>
+        <select id="report">
+          <option value="bottle">Blue steel bottle</option>
+          <option value="keys">Room keys with red keyring</option>
+        </select>
+        <h3>Ranked suggestions</h3>
+        <ol id="suggestions" aria-live="polite"></ol>
+      </section>
+      <section aria-labelledby="claims-title">
+        <h2 id="claims-title">Review ownership claims</h2>
+        <p id="found-item"></p>
+        <p class="status">Item status <strong id="item-status">Available</strong></p>
+        <ul id="claims"></ul>
+        <button id="handover" type="button" disabled>Confirm handover</button>
+        <button id="reset" type="button" class="quiet">Reset demo</button>
+        <p id="feedback" role="status"></p>
+      </section>
+    </div>
+    <p class="note">CampusFind’s Java 21 test suite passed all 92 tests in GitHub Actions. <a href="./ci-result.txt">Read the recorded output</a>.</p>
+    <noscript><p>JavaScript is required to run this demo.</p></noscript>
+  </main>
+</body>
+</html>

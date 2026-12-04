@@ -11,9 +11,16 @@ export const ProjectCard = ({ project }: { project: PortfolioProject }) => (
       <p className="text-sm font-medium text-gray-300">{project.stack}</p>
       {project.verification && (
         <div className="mt-2 rounded-md border border-purple-400/25 bg-purple-950/30 p-3">
-          <p className="text-sm font-semibold text-purple-200">{project.verification.result}</p>
+          <a href={project.verification.report} className="inline-block rounded border border-purple-300/30 px-2 py-1 text-sm font-semibold text-purple-200 underline underline-offset-2">
+            GitHub Actions summary · {project.verification.result}
+          </a>
           <p className="mt-1 text-sm text-gray-300">{project.verification.description}</p>
         </div>
+      )}
+      {project.demo && (
+        <a className="button-primary mt-1 w-fit rounded-md px-3 py-2 text-sm font-semibold text-white" href={project.demo}>
+          Try the interactive demo
+        </a>
       )}
       {project.link && <a className="mt-auto w-fit pt-1 text-sm text-purple-200 underline" href={project.link}>View {project.title} on GitHub</a>}
     </div>
