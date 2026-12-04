@@ -17,7 +17,7 @@ export const HeroContent = () => {
     <motion.div
       initial={enabled ? "hidden" : false}
       animate="visible"
-      className="flex items-center justify-center flex-col-reverse px-5 pt-20 md:flex-row md:px-20 md:mt-40 md:pt-0 w-full z-[20]"
+      className="z-[20] flex min-h-[min(48rem,100svh)] w-full items-start px-[clamp(1.25rem,12vw,5rem)] pt-40 md:mt-40 md:min-h-0 md:items-center md:justify-center md:px-20 md:pt-0"
     >
       <div className="h-full w-full flex flex-col gap-5 justify-center m-auto text-start">
         <motion.div
@@ -32,7 +32,7 @@ export const HeroContent = () => {
 
         <motion.h1 id="hero-title"
           variants={slideInFromLeft(0.5)}
-          className="flex flex-col gap-6 mt-6 text-4xl md:text-6xl font-normal text-white max-w-[600px] w-auto h-auto"
+          className="flex flex-col gap-6 mt-6 text-[clamp(2.25rem,12vw,3.75rem)] leading-none md:text-6xl font-normal text-white max-w-[600px] w-auto h-auto"
         >
           <span>
             Hi, I’m<br />
@@ -60,7 +60,7 @@ export const HeroContent = () => {
 
       <motion.div
         variants={slideInFromRight(0.8)}
-        className="w-full h-full flex justify-center items-center"
+        className="hidden w-full items-center justify-center md:flex"
       >
         <Image
           src="/hero-bg.svg"
@@ -68,7 +68,7 @@ export const HeroContent = () => {
           height={650}
           width={650}
           draggable={false}
-          className="max-w-[270px] select-none md:max-w-full"
+          className="select-none"
         />
       </motion.div>
     </motion.div>
