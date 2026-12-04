@@ -35,6 +35,7 @@ export type PortfolioProject = {
   category: string;
   stack: string;
   link?: string;
+  verification?: { result: string; description: string };
 };
 
 export const PROJECTS: readonly PortfolioProject[] = [
@@ -63,6 +64,10 @@ export const PROJECTS: readonly PortfolioProject[] = [
     stack: "Java · Spring Boot · PostgreSQL",
     image: "/projects/campusfind.png",
     imageAlt: "Illustration of a report, match, and claim workflow",
+    verification: {
+      result: "All 92 tests passed",
+      description: "Added JUnit 5 and Spring Boot integration tests for ranked matching, photo similarity, and staff claim approvals. GitHub Actions runs the full Maven suite on Java 21 for pull requests and pushes to main.",
+    },
   },
   {
     title: "CompliScan",

@@ -9,6 +9,12 @@ export const ProjectCard = ({ project }: { project: PortfolioProject }) => (
       <p className="text-xs font-semibold uppercase tracking-wider text-purple-200">{project.category}</p>
       <p className="text-gray-300">{project.description}</p>
       <p className="text-sm font-medium text-gray-300">{project.stack}</p>
+      {project.verification && (
+        <div className="mt-2 rounded-md border border-purple-400/25 bg-purple-950/30 p-3">
+          <p className="text-sm font-semibold text-purple-200">{project.verification.result}</p>
+          <p className="mt-1 text-sm text-gray-300">{project.verification.description}</p>
+        </div>
+      )}
       {project.link && <a className="mt-auto w-fit pt-1 text-sm text-purple-200 underline" href={project.link}>View {project.title} on GitHub</a>}
     </div>
   </article>
