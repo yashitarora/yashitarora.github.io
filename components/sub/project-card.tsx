@@ -24,7 +24,7 @@ export const ProjectCard = ({ project }: { project: PortfolioProject }) => (
       )}
       {project.demo && (
         <a className="button-primary mt-1 w-fit rounded-md px-3 py-2 text-sm font-semibold text-white" href={project.demo}>
-          {project.demoLabel ?? "Try the interactive demo"}
+          Try the interactive demo
         </a>
       )}
       {project.link && <a className="mt-auto w-fit pt-1 text-sm text-purple-200 underline" href={project.link}>View {project.title} on GitHub</a>}

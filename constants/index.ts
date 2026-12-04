@@ -37,20 +37,17 @@ export type PortfolioProject = {
   link?: string;
   verification?: { result: string; description: string; report: string; badge?: string };
   demo?: string;
-  demoLabel?: string;
 };
 
 export const PROJECTS: readonly PortfolioProject[] = [
   {
     title: "MeterIQ",
     category: "Full-stack analytics · Team project",
-    description: "Worked on the React dashboard, API integration, and case assignment for a smart-meter analytics platform that combines consumption trends, anomaly detection, and load forecasting. Built a customer billing flow with monthly statements and in-app demo payments.",
+    description: "Worked on the React dashboard, API integration, and case assignment for a smart-meter analytics platform that combines consumption trends, anomaly detection, and load forecasting.",
     stack: "React · Express · MongoDB · FastAPI",
     image: "/projects/meteriq.png",
     imageAlt: "Illustration of smart-meter usage bars",
     link: "https://github.com/aarushi2006/MeterIQ",
-    demo: "/meteriq-billing/",
-    demoLabel: "Try customer billing",
   },
   {
     title: "MedLens",
