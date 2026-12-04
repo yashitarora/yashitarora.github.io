@@ -35,7 +35,7 @@ export type PortfolioProject = {
   category: string;
   stack: string;
   link?: string;
-  verification?: { result: string; description: string; report: string };
+  verification?: { result: string; description: string; report: string; badge?: string };
   demo?: string;
 };
 
@@ -67,10 +67,12 @@ export const PROJECTS: readonly PortfolioProject[] = [
     imageAlt: "Illustration of a report, match, and claim workflow",
     verification: {
       result: "All 92 tests passed",
-      report: "/campusfind-demo/ci-result.txt",
+      report: "https://github.com/yashitarora/campusfind-showcase/actions/runs/47378173550",
+      badge: "https://github.com/yashitarora/campusfind-showcase/actions/workflows/ci.yml/badge.svg?branch=main",
       description: "Added JUnit 5 and Spring Boot integration tests for ranked matching, photo similarity, and staff claim approvals. GitHub Actions runs the full Maven suite on Java 21 for pull requests and pushes to main.",
     },
     demo: "/campusfind-demo/",
+    link: "https://github.com/yashitarora/campusfind-showcase",
   },
   {
     title: "CompliScan",
