@@ -9,14 +9,12 @@ import { usePortfolioMotion } from "@/components/sub/motion-provider";
 
 export function StarBackground() {
   const points = useRef<ThreePoints | null>(null);
-  const [sphere] = useState(() => new Float32Array(random.inSphere(new Float32Array(4800), { radius: 1.2 })));
+  const [sphere] = useState(() => new Float32Array(random.inSphere(new Float32Array(4998), { radius: 1.2 })));
 
   useFrame((_state, delta) => {
     if (!points.current) return;
     points.current.rotation.x -= delta / 10;
     points.current.rotation.y -= delta / 15;
-    const scroll = Math.min(window.scrollY, 1200);
-    points.current.rotation.z = scroll * 0.00015;
   });
 
   return (
@@ -44,7 +42,7 @@ export function StarsCanvas() {
   return (
     <div className="stars-backdrop" aria-hidden="true">
       {hasWebGL && !reduced && (
-        <Canvas dpr={[1, 1.4]} camera={{ position: [0, 0, 1] }} frameloop={enabled ? "always" : "demand"} fallback={null}>
+        <Canvas camera={{ position: [0, 0, 1] }} frameloop={enabled ? "always" : "demand"} fallback={null}>
           <StarBackground />
         </Canvas>
       )}

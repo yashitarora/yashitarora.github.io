@@ -10,10 +10,9 @@ export const PROFILE = {
 } as const;
 
 export const NAV_LINKS = [
-  { title: "About", link: "#about-me" },
+  { title: "About me", link: "#about-me" },
   { title: "Skills", link: "#skills" },
-  { title: "Projects", link: "#work" },
-  { title: "Experience", link: "#experience" },
+  { title: "Projects", link: "#projects" },
 ] as const;
 
 export const SOCIALS = [
@@ -21,17 +20,11 @@ export const SOCIALS = [
   { name: "LinkedIn", icon: RxLinkedinLogo, link: PROFILE.linkedin },
 ] as const;
 
-export const SKILL_DATA = [
-  { name: "Python", abbreviation: "Py" },
-  { name: "Java", abbreviation: "Jv" },
-  { name: "JavaScript", image: "js.png" },
-  { name: "React", image: "react.png" },
-  { name: "Node.js", image: "node.png" },
-  { name: "Express", image: "express.png" },
-  { name: "PostgreSQL", image: "postgresql.png" },
-  { name: "MongoDB", image: "mongodb.png" },
-  { name: "Spring Boot", abbreviation: "SB" },
-  { name: "scikit-learn", abbreviation: "ML" },
+export const SKILL_ROWS = [
+  [{name:"HTML",image:"html.png"}, {name:"CSS",image:"css.png"}, {name:"JavaScript",image:"js.png"}, {name:"React",image:"react.png"}, {name:"Next.js",image:"next.png"}, {name:"Tailwind CSS",image:"tailwind.png"}],
+  [{name:"Python",abbreviation:"Py"}, {name:"Java",abbreviation:"Jv"}, {name:"Spring Boot",abbreviation:"SB"}, {name:"scikit-learn",abbreviation:"ML"}],
+  [{name:"Node.js",image:"node.png"}, {name:"Express",image:"express.png"}, {name:"PostgreSQL",image:"postgresql.png"}, {name:"MongoDB",image:"mongodb.png"}, {name:"Docker",image:"docker.png"}],
+  [{name:"TypeScript",image:"ts.png"}, {name:"Three.js",abbreviation:"3D"}, {name:"Framer Motion",image:"framer.png"}],
 ];
 
 export type PortfolioProject = {

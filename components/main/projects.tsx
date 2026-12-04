@@ -2,12 +2,11 @@ import { ProjectCard } from "@/components/sub/project-card";
 import { PROJECTS } from "@/constants";
 
 export const Projects = () => (
-  <section id="work" aria-labelledby="work-title" className="site-wrap section-spacing">
-    <div className="text-center">
-      <h2 id="work-title" className="gradient-heading section-title">Selected Projects</h2>
-      <p className="mt-3 text-gray-300">Full-stack development, applied ML research, and computer vision.</p>
+  <section id="projects" aria-labelledby="work-title" className="flex flex-col items-center justify-center px-5 py-20 md:px-10">
+    <div id="work" className="text-center">
+      <h2 id="work-title" className="bg-gradient-to-r from-purple-500 to-cyan-500 bg-clip-text py-20 text-[40px] font-semibold text-transparent">Selected Projects</h2>
     </div>
-    <div className="mt-8 grid gap-5 md:grid-cols-2">
+    <div className="grid w-full gap-10 md:grid-cols-3">
       {PROJECTS.map(project => <ProjectCard key={project.title} project={project} />)}
     </div>
     <aside className="mt-5 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-[#442a6880] bg-[#100925b0] p-5">

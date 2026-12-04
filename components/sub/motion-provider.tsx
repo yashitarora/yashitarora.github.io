@@ -21,18 +21,23 @@ export function MotionToggle() {
   const { reduced, paused, toggle } = usePortfolioMotion();
   if (reduced) return null;
   return (
-    <button type="button" className="motion-toggle" aria-pressed={paused} onClick={toggle}>
+    <button type="button" className="rounded-lg border border-purple-400/40 px-3 py-1 text-sm" aria-pressed={paused} onClick={toggle}>
       {paused ? "Play motion" : "Pause motion"}
     </button>
   );
 }
 
-export function MotionVideo({ src, className }: { src: string; className?: string }) {
+export function MotionVideo({ src, className, eager = false }: { src: string; className?: string; eager?: boolean }) {
   const { enabled, reduced } = usePortfolioMotion();
   const ref = useRef<HTMLVideoElement>(null);
   useEffect(() => {
     const video = ref.current;
     if (!video || !enabled) return;
+    if (eager) {
+      if (!video.hasAttribute("src")) video.src = src;
+      void video.play().catch(() => {});
+      return () => video.pause();
+    }
     const playback = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) {
         video.pause();
@@ -46,6 +51,6 @@ export function MotionVideo({ src, className }: { src: string; className?: strin
       playback.disconnect();
       video.pause();
     };
-  }, [enabled, src]);
+  }, [eager, enabled, src]);
   return <video ref={ref} className={className} muted loop playsInline preload="none" hidden={reduced} aria-hidden="true" />;
 }

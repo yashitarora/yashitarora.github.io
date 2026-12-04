@@ -2,7 +2,7 @@
 
 [View the live portfolio](https://yashitarora.github.io/) · [Selected projects](https://yashitarora.github.io/#work)
 
-A Next.js portfolio for my software engineering and applied ML work. The site uses the App Router, Three.js through React Three Fiber for the animated starfield, and Framer Motion for the template’s section animations.
+A Next.js portfolio for my software engineering and applied ML work. The site uses the App Router, Three.js through React Three Fiber for the animated starfield, and Framer Motion for the template’s original hero and skill animations. The site follows the original section order, including its animated lock interlude and three-column project layout.
 
 | Project | Focus |
 | --- | --- |
