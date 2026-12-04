@@ -28,6 +28,21 @@ jobs:
       - run: pnpm build
         env:
           NEXT_TELEMETRY_DISABLED: "1"
+      - name: Check out the tested MeterIQ billing demo
+        uses: actions/checkout@v6
+        with:
+          repository: aarushi2006/MeterIQ
+          ref: c1cca3f546c2aff5df8d8a6ab15cfeeda5bb7f9e
+          path: .meteriq-demo-build
+          persist-credentials: false
+      - name: Build the MeterIQ customer demo
+        working-directory: .meteriq-demo-build/code/frontend
+        env:
+          VITE_BASE_PATH: /meteriq-billing/
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run build:billing-demo -- --outDir "$GITHUB_WORKSPACE/out/meteriq-billing" --emptyOutDir
+          mv "$GITHUB_WORKSPACE/out/meteriq-billing/billing-demo.html" "$GITHUB_WORKSPACE/out/meteriq-billing/index.html"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: out
