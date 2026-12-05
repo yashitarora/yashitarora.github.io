@@ -36,7 +36,13 @@ export type PortfolioProject = {
   category: string;
   stack: string;
   link?: string;
-  verification?: { result: string; description: string; report: string; badge?: string };
+  verification?: {
+    result: string;
+    description: string;
+    report: string;
+    badge?: string;
+    additionalCheck?: { label: string; href: string };
+  };
   website?: string;
 };
 
@@ -68,9 +74,13 @@ export const PROJECTS: readonly PortfolioProject[] = [
     imageAlt: "Illustration of a report, match, and claim workflow",
     verification: {
       result: "All 93 tests passed",
-      report: "https://github.com/yashitarora/campusfind-showcase/actions/runs/47500897674",
+      report: "https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224",
       badge: "https://github.com/yashitarora/campusfind-showcase/actions/workflows/ci.yml/badge.svg?branch=main",
-      description: "Added JUnit 5 and Spring Boot integration tests for ranked matching, photo similarity, and concurrent staff approvals for the same item. GitHub Actions runs the full Maven suite on Java 21 for pull requests and pushes to main.",
+      description: "A PostgreSQL 16 integration test confirms that when two staff members approve competing claims for the same item at once, exactly one approval succeeds.",
+      additionalCheck: {
+        label: "View the passing PostgreSQL check",
+        href: "https://github.com/yashitarora/campusfind-showcase/actions/runs/47502267224/job/145618712041",
+      },
     },
     website: "https://yashitarora.github.io/campusfind-showcase/",
     link: "https://github.com/yashitarora/campusfind-showcase",

@@ -20,6 +20,11 @@ export const ProjectCard = ({ project }: { project: PortfolioProject }) => (
             {project.verification.result}
           </a>
           <p className="mt-1 text-sm text-gray-300">{project.verification.description}</p>
+          {project.verification.additionalCheck && (
+            <a href={project.verification.additionalCheck.href} className="mt-2 block w-fit text-sm font-semibold text-purple-200 underline underline-offset-2">
+              {project.verification.additionalCheck.label}
+            </a>
+          )}
         </div>
       )}
       {project.website && (
