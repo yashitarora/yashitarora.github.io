@@ -1,32 +1,13 @@
-# Yashit Arora’s Space Portfolio
+# Yashit Arora’s portfolio
 
-[View the live portfolio](https://yashitarora.github.io/) · [Selected projects](https://yashitarora.github.io/#work)
+[Live portfolio](https://yashitarora.github.io/) · [Project showcase](https://yashitarora.github.io/#projects)
 
-A Next.js portfolio for my software engineering and applied ML work. The site uses the App Router, Three.js through React Three Fiber for the animated starfield, and Framer Motion for the template’s original hero and skill animations. The site follows the original section order, including its animated lock interlude and three-column project layout.
+A scroll-driven engineering portfolio with an interactive editor, keyboard project search, a rotating electricity meter, and project chapters. The editorial sequence takes inspiration from [Rohith Pranov’s cinematic portfolio](https://github.com/Rohithpranov07/Portfolio-cinematic). The scenes are implemented locally using React and CSS transforms. Mobile and reduced-motion layouts expose the same content in reading order.
 
-| Project | Focus |
-| --- | --- |
-| [MeterIQ](https://github.com/aarushi2006/MeterIQ) | Smart-meter analytics, load forecasting, and investigations |
-| [MedLens](https://github.com/aarushi2006/MedLens) | Applied ML research prototype evaluating seven independent models across three cohorts |
-| CampusFind | Campus lost-and-found with explainable matching and claim tracking |
-| CompliScan | OCR and rule-based checks for packaged-product labels |
+MeterIQ, MedLens, CampusFind and CompliScan are defined in `constants/index.ts`. The résumé and project illustrations live in `public/`.
 
-## Run locally
+## Development
 
-Use Node.js 24 and pnpm 11.25.0.
+Use Node.js 24 and pnpm 11.25.0. Run `pnpm install --frozen-lockfile --ignore-scripts`, followed by `pnpm dev`. Run `pnpm build` to export to `out/`. GitHub Pages deploys the exported site from the existing workflow.
 
-```sh
-pnpm install --frozen-lockfile --ignore-scripts
-pnpm dev
-```
-
-Open [localhost:3000](http://localhost:3000/). Run `pnpm build` to export the production site to `out/`. The Pages workflow publishes that directory for each push to `main`.
-
-| Directory | Purpose |
-| --- | --- |
-| `app/` | Next.js App Router entry points and global styles |
-| `components/` | Adapted template sections, starfield, cards, and motion controls |
-| `constants/` and `config/` | Project content, navigation, and site metadata |
-| `public/` | Project illustrations and template artwork |
-
-Adapted from [Space Portfolio by Sanidhya Kumar Verma](https://github.com/sanidhyy/space-portfolio/tree/72b1d53402ba392fb0d2869445b01b18599aecf3). The original copyright and [MIT license](LICENSE) are included.
+The earlier space theme was adapted from [Sanidhya Kumar Verma’s Space Portfolio](https://github.com/sanidhyy/space-portfolio). Its original [MIT license](LICENSE) is retained.

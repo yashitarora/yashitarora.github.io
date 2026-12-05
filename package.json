@@ -1,5 +1,5 @@
 {
-  "name": "yashit-arora-space-portfolio",
+  "name": "yashit-arora-cinematic-portfolio",
   "version": "1.0.1",
   "private": true,
   "scripts": {
@@ -11,13 +11,13 @@
     "name": "Yashit Arora",
     "url": "https://yashitarora.github.io/"
   },
-  "description": "Yashit Arora’s Next.js and Three.js portfolio.",
+  "description": "Yashit Arora’s scroll-driven machine learning and software portfolio.",
   "keywords": [
     "reactjs",
     "nextjs",
     "vercel",
     "react",
-    "space-portfolio",
+    "cinematic-portfolio",
     "portfolio",
     "react-icons",
     "cn",
