@@ -22,9 +22,9 @@ export const ProjectCard = ({ project }: { project: PortfolioProject }) => (
           <p className="mt-1 text-sm text-gray-300">{project.verification.description}</p>
         </div>
       )}
-      {project.demo && (
-        <a className="button-primary mt-1 w-fit rounded-md px-3 py-2 text-sm font-semibold text-white" href={project.demo}>
-          Try the interactive demo
+      {project.website && (
+        <a className="button-primary mt-1 w-fit rounded-md px-3 py-2 text-sm font-semibold text-white" href={project.website}>
+          Visit CampusFind website
         </a>
       )}
       {project.link && <a className="mt-auto w-fit pt-1 text-sm text-purple-200 underline" href={project.link}>View {project.title} on GitHub</a>}

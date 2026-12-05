@@ -6,6 +6,7 @@ export const PROFILE = {
   github: "https://github.com/yashitarora",
   linkedin: "https://www.linkedin.com/in/yashit-arora/",
   email: "mailto:arorayashit22@gmail.com",
+  resume: "/Yashit_Arora_Resume.pdf",
   sourceCode: "https://github.com/yashitarora/yashitarora.github.io",
 } as const;
 
@@ -36,7 +37,7 @@ export type PortfolioProject = {
   stack: string;
   link?: string;
   verification?: { result: string; description: string; report: string; badge?: string };
-  demo?: string;
+  website?: string;
 };
 
 export const PROJECTS: readonly PortfolioProject[] = [
@@ -71,7 +72,7 @@ export const PROJECTS: readonly PortfolioProject[] = [
       badge: "https://github.com/yashitarora/campusfind-showcase/actions/workflows/ci.yml/badge.svg?branch=main",
       description: "Added JUnit 5 and Spring Boot integration tests for ranked matching, photo similarity, and staff claim approvals. GitHub Actions runs the full Maven suite on Java 21 for pull requests and pushes to main.",
     },
-    demo: "/campusfind-demo/",
+    website: "https://yashitarora.github.io/campusfind-showcase/",
     link: "https://github.com/yashitarora/campusfind-showcase",
   },
   {

@@ -3,6 +3,7 @@
 import { SparklesIcon } from "@heroicons/react/24/solid";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import { PROFILE } from "@/constants";
 import { usePortfolioMotion } from "@/components/sub/motion-provider";
 
 import {
@@ -50,12 +51,17 @@ export const HeroContent = () => {
           forecasting systems, and tools that make model results easier to review.
         </motion.p>
 
-        <motion.a href="#projects"
+        <motion.div
           variants={slideInFromLeft(1)}
-          className="py-2 button-primary text-center text-white cursor-pointer rounded-lg max-w-[200px]"
+          className="flex flex-wrap gap-3"
         >
-          Explore my projects
-        </motion.a>
+          <a href="#projects" className="button-primary rounded-lg px-4 py-2 text-center text-white">
+            Explore my projects
+          </a>
+          <a href={PROFILE.resume} className="rounded-lg border border-purple-300/50 px-4 py-2 text-center text-white hover:bg-purple-900/40">
+            Resume (PDF)
+          </a>
+        </motion.div>
       </div>
 
       <motion.div
