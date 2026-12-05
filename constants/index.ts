@@ -67,10 +67,10 @@ export const PROJECTS: readonly PortfolioProject[] = [
     image: "/projects/campusfind.png",
     imageAlt: "Illustration of a report, match, and claim workflow",
     verification: {
-      result: "All 92 tests passed",
-      report: "https://github.com/yashitarora/campusfind-showcase/actions/runs/47378173550",
+      result: "All 93 tests passed",
+      report: "https://github.com/yashitarora/campusfind-showcase/actions/runs/47500897674",
       badge: "https://github.com/yashitarora/campusfind-showcase/actions/workflows/ci.yml/badge.svg?branch=main",
-      description: "Added JUnit 5 and Spring Boot integration tests for ranked matching, photo similarity, and staff claim approvals. GitHub Actions runs the full Maven suite on Java 21 for pull requests and pushes to main.",
+      description: "Added JUnit 5 and Spring Boot integration tests for ranked matching, photo similarity, and concurrent staff approvals for the same item. GitHub Actions runs the full Maven suite on Java 21 for pull requests and pushes to main.",
     },
     website: "https://yashitarora.github.io/campusfind-showcase/",
     link: "https://github.com/yashitarora/campusfind-showcase",
