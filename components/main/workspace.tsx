@@ -95,14 +95,17 @@ export function Workspace() {
               <VscTerminal /> &nbsp; welcome.tsx
             </div>
             <div className="doc-body">
-              <span className="dim">Hi, I’m</span>
-              <h2>
-                Yashit Arora<span>.</span>
-              </h2>
+              <span className="dim">Featured project</span>
+              <h2>MeterIQ</h2>
               <p>
-                Computer Science at Thapar. I build forecasting models and the
-                software people use to understand their results.
+                I use smart-meter readings to evaluate electricity demand forecasts.
+                I also built the billing flow that lets customers view their monthly
+                usage and download a receipt.
               </p>
+              <div className="links">
+                <a className="primary" href="#meteriq">Explore MeterIQ ↓</a>
+                <a href={PROFILE.resume}>Résumé (PDF) ↗</a>
+              </div>
               <div className="snippet">
                 <small>portfolio / profile.ts</small>
                 <code>
@@ -117,12 +120,6 @@ export function Workspace() {
                   <br />
                   &#125;
                 </code>
-              </div>
-              <div className="links">
-                <a className="primary" href="#projects">
-                  Explore my work ↓
-                </a>
-                <a href={PROFILE.resume}>Résumé ↗</a>
               </div>
             </div>
           </div>

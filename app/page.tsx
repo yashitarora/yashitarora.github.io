@@ -93,8 +93,8 @@ export default function Home() {
     <main id="main">
       <Stage kind="intro">
         <div className="headline">
-          <p>Machine learning & software engineering</p>
           <h1>Yashit Arora</h1>
+          <p>I build forecasting models and the software around them.</p>
         </div>
         <div className="editor-frame">
           <Workspace />
