@@ -113,16 +113,16 @@ export function Workspace() {
               <VscTerminal /> &nbsp; welcome.tsx
             </div>
             <div className="doc-body">
-              <span className="dim">Featured project</span>
-              <h2>MeterIQ</h2>
+              <span className="dim">Hi, I’m</span>
+              <h2>{PROFILE.name}</h2>
               <p>
-                I use smart-meter readings to evaluate electricity demand
-                forecasts. I also built the billing flow that lets customers
-                view their monthly usage and download a receipt.
+                I study Computer Science at Thapar and graduate in 2028. My
+                interests are forecasting, anomaly detection, and building
+                software that helps people understand their data.
               </p>
               <div className="links">
-                <a className="primary" href="#meteriq">
-                  Explore MeterIQ ↓
+                <a className="primary" href="#projects">
+                  Explore my projects ↓
                 </a>
                 <a href={PROFILE.resume}>Résumé (PDF) ↗</a>
               </div>
@@ -136,7 +136,7 @@ export function Workspace() {
                   &nbsp; tools: [<em>&quot;Python&quot;</em>,{" "}
                   <em>&quot;SQL&quot;</em>, <em>&quot;Java&quot;</em>],
                   <br />
-                  &nbsp; project: <em>&quot;MeterIQ&quot;</em>
+                  &nbsp; graduation: 2028
                   <br />
                   &#125;
                 </code>
@@ -160,6 +160,7 @@ export function Workspace() {
               <a href={"#" + p.title.toLowerCase()} key={p.title}>
                 <Image src={p.image} alt="" width={280} height={125} />
                 <strong>{p.title} ↗</strong>
+                <span className="project-credit">{p.category}</span>
               </a>
             ))}
           </aside>

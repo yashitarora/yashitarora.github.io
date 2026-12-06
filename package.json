@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "test:search": "playwright test tests/portfolio-search.spec.mjs"
   },
   "author": {
     "name": "Yashit Arora",
@@ -68,6 +69,7 @@
     "three": "^0.187.0"
   },
   "devDependencies": {
+    "@playwright/test": "1.62.1",
     "@types/node": "^26",
     "@types/react": "^19",
     "@types/react-dom": "^19",

@@ -111,9 +111,10 @@ export default function Home() {
                 <i>signal.</i>
               </h2>
               <p>
-                I study Computer Science at Thapar. On MeterIQ, I work with
-                electricity readings at both ends of the system, from evaluating
-                load forecasts to building the monthly bill a customer sees.
+                I like working with data whose patterns change over time. As a
+                contributor to the MeterIQ team, I corrected how we evaluate
+                electricity demand forecasts and built the billing flow that
+                turns meter readings into monthly statements.
               </p>
             </div>
             <Meter />

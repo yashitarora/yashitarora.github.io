@@ -8,6 +8,8 @@ MeterIQ, MedLens, CampusFind and CompliScan are defined in `constants/index.ts`.
 
 ## Development
 
-Use Node.js 24 and pnpm 11.25.0. Run `pnpm install --frozen-lockfile --ignore-scripts`, followed by `pnpm dev`. Run `pnpm build` to export to `out/`. GitHub Pages deploys the exported site from the existing workflow.
+Use Node.js 24 and pnpm 11.25.0. Run `pnpm install --frozen-lockfile --ignore-scripts`, followed by `pnpm dev`. Run `pnpm build` to export to `out/`.
+
+To check search locally, install Chromium with `pnpm exec playwright install --only-shell chromium` and run `pnpm test:search` against the export. The test server uses Python 3. GitHub Actions runs the same four browser cases on pull requests to `main` and before publishing changes from `main`.
 
 The earlier space theme was adapted from [Sanidhya Kumar Verma’s Space Portfolio](https://github.com/sanidhyy/space-portfolio). Its original [MIT license](LICENSE) is retained.

@@ -339,8 +339,14 @@ img {
 }
 .inspector strong {
   display: block;
-  padding: 0.4rem 0.65rem;
+  padding: 0.4rem 0.65rem 0;
   font-size: 0.8rem;
+}
+.project-credit {
+  display: block;
+  padding: 0 0.65rem 0.5rem;
+  color: var(--dim);
+  font-size: 0.75rem;
 }
 .status {
   justify-content: space-between;
