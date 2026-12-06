@@ -1,6 +1,3 @@
-"use client";
-
-import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import {
   VscFiles,
@@ -23,28 +20,39 @@ const destinations = [
 ];
 
 export function Workspace() {
-  const dialog = useRef<HTMLDialogElement>(null);
-  const [query, setQuery] = useState("");
-  const openSearch = () => {
-    setQuery("");
-    dialog.current?.showModal();
-  };
-  useEffect(() => {
-    const shortcut = (event: KeyboardEvent) => {
-      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
-        event.preventDefault();
-        if (dialog.current?.open) dialog.current.close();
-        else openSearch();
-      }
-    };
-    window.addEventListener("keydown", shortcut);
-    return () => window.removeEventListener("keydown", shortcut);
-  }, []);
-  const results = destinations.filter((d) =>
-    d.name.toLowerCase().includes(query.trim().toLowerCase()),
-  );
   return (
     <>
+      <dialog
+        id="portfolio-search"
+        suppressHydrationWarning
+        className="palette"
+        aria-label="Search portfolio"
+      >
+        <div>
+          <input
+            type="search"
+            autoFocus
+            aria-label="Search by project or section"
+            placeholder="Find a project or section…"
+          />
+          <button type="button" data-close-search aria-label="Close search">
+            Esc
+          </button>
+        </div>
+        <ul>
+          {destinations.map((d) => (
+            <li key={d.name} data-search-name={d.name} suppressHydrationWarning>
+              <a href={d.href}>
+                {d.name}
+                <span>↗</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p data-no-results hidden suppressHydrationWarning>
+          No matching projects or sections.
+        </p>
+      </dialog>
       <div className="editor">
         <header className="editor-bar">
           <span className="lights" aria-hidden="true">
@@ -53,7 +61,12 @@ export function Workspace() {
             <i />
           </span>
           <span className="window-name">Portfolio</span>
-          <button className="search" onClick={openSearch}>
+          <button
+            className="search"
+            type="button"
+            aria-haspopup="dialog"
+            aria-controls="portfolio-search"
+          >
             <VscSearch /> Search portfolio <kbd>⌘ K</kbd>
           </button>
           <a
@@ -69,7 +82,12 @@ export function Workspace() {
             <a href="#projects" aria-label="Projects">
               <VscFiles />
             </a>
-            <button onClick={openSearch} aria-label="Search">
+            <button
+              type="button"
+              aria-haspopup="dialog"
+              aria-controls="portfolio-search"
+              aria-label="Search"
+            >
               <VscSearch />
             </button>
             <a href={PROFILE.github} aria-label="GitHub">
@@ -98,12 +116,14 @@ export function Workspace() {
               <span className="dim">Featured project</span>
               <h2>MeterIQ</h2>
               <p>
-                I use smart-meter readings to evaluate electricity demand forecasts.
-                I also built the billing flow that lets customers view their monthly
-                usage and download a receipt.
+                I use smart-meter readings to evaluate electricity demand
+                forecasts. I also built the billing flow that lets customers
+                view their monthly usage and download a receipt.
               </p>
               <div className="links">
-                <a className="primary" href="#meteriq">Explore MeterIQ ↓</a>
+                <a className="primary" href="#meteriq">
+                  Explore MeterIQ ↓
+                </a>
                 <a href={PROFILE.resume}>Résumé (PDF) ↗</a>
               </div>
               <div className="snippet">
@@ -152,35 +172,6 @@ export function Workspace() {
           <span>TypeScript JSX</span>
         </div>
       </div>
-      <dialog ref={dialog} className="palette" aria-label="Search portfolio">
-        <div>
-          <input
-            type="search"
-            autoFocus
-            aria-label="Search by project or section"
-            placeholder="Find a project or section…"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
-          <button
-            onClick={() => dialog.current?.close()}
-            aria-label="Close search"
-          >
-            Esc
-          </button>
-        </div>
-        <ul>
-          {results.map((d) => (
-            <li key={d.name}>
-              <a href={d.href} onClick={() => dialog.current?.close()}>
-                {d.name}
-                <span>↗</span>
-              </a>
-            </li>
-          ))}
-        </ul>
-        {!results.length && <p>No matching projects or sections.</p>}
-      </dialog>
     </>
   );
 }
