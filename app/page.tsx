@@ -9,27 +9,14 @@ import { Gallery, ContactCard, MotionSwitch } from "@/components/main/gallery";
 import { Stage } from "@/components/main/stage";
 import { Workspace } from "@/components/main/workspace";
 
-function Meter() {
+function DeveloperBadge() {
   return (
-    <div className="meter-space" aria-hidden="true">
-      <div className="meter-shell">
-        <div className="meter-base" />
-        <div className="meter-side" />
-        <div className="meter-face">
-          <div className="maker">
-            METER<span>IQ</span>
-          </div>
-          <div className="lcd">
-            <small>ACTIVE ENERGY</small>
-            <strong>001284.6</strong>
-            <span>kWh</span>
-          </div>
-          <div className="meter-led">
-            <i /> &nbsp; 1000 imp/kWh
-          </div>
-          <div className="meter-ribs" />
-          <div className="meter-strip">BR35 &nbsp; ▌▏▐▌▌▏▐▌▏▌▐▌</div>
-        </div>
+    <div className="badge-space" aria-hidden="true">
+      <div className="developer-badge">
+        <small>THAPAR / 2028</small>
+        <strong>YA<span>.</span></strong>
+        <b>Yashit Arora</b>
+        <small>Software Developer</small>
       </div>
     </div>
   );
@@ -94,7 +81,7 @@ export default function Home() {
       <Stage kind="intro">
         <div className="headline">
           <h1>Yashit Arora</h1>
-          <p>I build forecasting models and the software around them.</p>
+          <p>Software Developer | AI/ML &amp; Data Science</p>
         </div>
         <div className="editor-frame">
           <Workspace />
@@ -106,18 +93,18 @@ export default function Home() {
             <div className="about-copy">
               <small>About me</small>
               <h2>
-                Reading the
+                Code meets
                 <br />
-                <i>signal.</i>
+                <i>data.</i>
               </h2>
               <p>
-                I like working with data whose patterns change over time. As a
-                contributor to the MeterIQ team, I corrected how we evaluate
-                electricity demand forecasts and built the billing flow that
-                turns meter readings into monthly statements.
+                I study Computer Science at Thapar, where I major in AI/ML.
+                I like following a problem from the first messy dataset to
+                the screen where someone uses the result. That means testing
+                models, building APIs and designing interfaces.
               </p>
             </div>
-            <Meter />
+            <DeveloperBadge />
           </div>
           <div className="curtain" aria-hidden="true">
             <small>Chapter 01</small>

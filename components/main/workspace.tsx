@@ -116,9 +116,9 @@ export function Workspace() {
               <span className="dim">Hi, I’m</span>
               <h2>{PROFILE.name}</h2>
               <p>
-                I study Computer Science at Thapar and graduate in 2028. My
-                interests are forecasting, anomaly detection, and building
-                software that helps people understand their data.
+                I’m a software developer studying Computer Science at Thapar
+                (Class of 2028). I build web applications and work with
+                machine learning models in Python.
               </p>
               <div className="links">
                 <a className="primary" href="#projects">
@@ -131,7 +131,7 @@ export function Workspace() {
                 <code>
                   <b>const</b> profile = &#123;
                   <br />
-                  &nbsp; focus: <em>&quot;Applied machine learning&quot;</em>,
+                  &nbsp; focus: <em>&quot;AI/ML &amp; Data Science&quot;</em>,
                   <br />
                   &nbsp; tools: [<em>&quot;Python&quot;</em>,{" "}
                   <em>&quot;SQL&quot;</em>, <em>&quot;Java&quot;</em>],
@@ -146,7 +146,7 @@ export function Workspace() {
           <aside className="inspector">
             <small>Current focus</small>
             <div className="focus-box">
-              <span /> Applied ML &amp; forecasting
+              <span /> AI/ML &amp; Data Science
             </div>
             <small>Toolkit</small>
             <div className="mini-stack">

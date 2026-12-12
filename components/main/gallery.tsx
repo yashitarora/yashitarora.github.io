@@ -5,7 +5,7 @@ import Image from "next/image";
 import { PROJECTS } from "@/constants";
 
 const notes = [
-  "A meter reading becomes a customer statement. Open MeterIQ to explore the billing interface, or trace the forecasting fix in the shared repository.",
+  "I checked a monthly bill against 13,920 readings and removed features that leaked the answer into forecast evaluation.",
   "Seven independent models cover different kidney outcomes. The evaluation keeps three patient cohorts separate.",
   "Two staff members can review competing claims for one item. A PostgreSQL integration test checks that only one approval succeeds.",
   "Packaging declarations pass through OCR and validation rules. Reviewers can inspect the evidence for a flagged label.",
