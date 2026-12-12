@@ -88,10 +88,11 @@ export const PROJECTS: readonly PortfolioProject[] = [
   },
   {
     title: "CompliScan",
-    category: "Computer vision · Independent project",
-    description: "Built an OCR workflow to extract required packaged-product declarations, including maximum retail price and net quantity. Added rules and evidence views for manual review.",
+    category: "Computer vision · SIH team project",
+    description: "Our team built CompliScan for Smart India Hackathon. It reads product labels, extracts the maximum retail price and net quantity, and highlights the original text so inspectors can review flagged fields.",
     stack: "PaddleOCR · Computer vision · Rule-based validation",
     image: "/projects/compliscan.png",
     imageAlt: "Illustration of a scanner reading a package label",
+    link: "https://github.com/sawaransh/CompliScan",
   },
 ];
