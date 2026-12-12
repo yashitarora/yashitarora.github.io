@@ -38,8 +38,16 @@ function Project({ project }: { project: PortfolioProject }) {
         <small>{project.category}</small>
         <h3>{project.title}</h3>
         <p>{project.description}</p>
+        {project.title === "MeterIQ" && (
+          <p>Try the four methods on synthetic data in the interactive preview.</p>
+        )}
         <p className="stack">{project.stack}</p>
         <div className="links">
+          {project.title === "MeterIQ" && (
+            <a className="primary" href="https://meter-iq.vercel.app/ml-preview.html">
+              ML preview · No login ↗
+            </a>
+          )}
           {project.website && <a href={project.website}>Open website ↗</a>}
           {project.link && <a href={project.link}>Repository ↗</a>}
           {project.title === "MeterIQ" && (
@@ -65,7 +73,7 @@ function Project({ project }: { project: PortfolioProject }) {
             <p>{verification.description}</p>
             {verification.additionalCheck && (
               <a href={verification.additionalCheck.href}>
-                PostgreSQL check ↗
+                {verification.additionalCheck.label} ↗
               </a>
             )}
           </div>
