@@ -57,3 +57,21 @@ test("each project opens its own website and retains its repository", async ({ p
     expect(box.x + box.width).toBeLessThanOrEqual(page.viewportSize().width);
   }
 });
+
+test("MeterIQ links its historical results to the benchmark and PR", async ({ page }) => {
+  await page.goto("/#meteriq");
+  const card = page.locator("article#meteriq");
+  const repo = "https://github.com/aarushi2006/MeterIQ";
+  const pr = card.getByRole("link", { name: /Benchmark PR/ });
+  const report = card.getByRole("link", { name: /Forecasting benchmarks/ });
+  await expect(pr).toHaveAttribute("href", `${repo}/pull/10`);
+  await expect(report).toHaveAttribute("href", `${repo}/blob/master/ML_BENCHMARKS.md`);
+  await pr.focus();
+  await page.keyboard.press("Tab");
+  await expect(card.getByRole("link", { name: /tests passed/ })).toBeFocused();
+  await page.keyboard.press("Tab");
+  await expect(report).toBeFocused();
+  const box = await report.boundingBox();
+  expect(box.x).toBeGreaterThanOrEqual(0);
+  expect(box.x + box.width).toBeLessThanOrEqual(page.viewportSize().width);
+});

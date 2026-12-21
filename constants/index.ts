@@ -49,18 +49,18 @@ export type PortfolioProject = {
 export const PROJECTS: readonly PortfolioProject[] = [
   {
     title: "MeterIQ",
-    category: "Full-stack analytics · Team project",
-    description: "I fixed forecast leakage and built customer billing APIs for our team’s platform. I compared four methods on 363,562 historical intervals across 81 meters. The last reading had the lowest MAE (1.829 Wh). Ridge regression had the lowest RMSE (5.516 Wh).",
+    category: "Forecasting & billing · Team project",
+    description: "I built a benchmark using 19.6 million smart meter readings. I compared four methods across three seasonal windows at 3 minutes, 15 minutes, 1 hour and 24 hours ahead.",
     verification: {
       result: "187 tests passed",
       report: "https://github.com/aarushi2006/MeterIQ/actions/runs/49262386310",
-      description: "100 ML tests, 31 backend tests and 56 desktop and mobile browser tests.",
+      description: "At 24 hours, gradient boosting had 17.8% lower RMSE than the last-reading baseline across 322,203 test intervals. At 3 minutes, the last reading had the lowest MAE.",
       additionalCheck: {
-        label: "Historical comparison",
-        href: "https://github.com/aarushi2006/MeterIQ/blob/master/FORECAST_PREVIEW.md",
+        label: "Forecasting benchmarks",
+        href: "https://github.com/aarushi2006/MeterIQ/blob/master/ML_BENCHMARKS.md",
       },
     },
-    stack: "React · Express · MongoDB · FastAPI",
+    stack: "Python · scikit-learn · FastAPI · React",
     image: "/projects/meteriq.png",
     imageAlt: "Illustration of smart-meter usage bars",
     link: "https://github.com/aarushi2006/MeterIQ",

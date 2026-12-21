@@ -39,7 +39,7 @@ function Project({ project }: { project: PortfolioProject }) {
         <h3>{project.title}</h3>
         <p>{project.description}</p>
         {project.title === "MeterIQ" && (
-          <p>Try the four methods on synthetic data in the interactive preview.</p>
+          <p>I also fixed target leakage and built customer billing APIs. The interactive lab uses simulated data.</p>
         )}
         <p className="stack">{project.stack}</p>
         <div className="links">
@@ -51,8 +51,8 @@ function Project({ project }: { project: PortfolioProject }) {
           {project.website && <a href={project.website} aria-label={`Open ${project.title} website`}>Open website ↗</a>}
           {project.link && <a href={project.link}>Repository ↗</a>}
           {project.title === "MeterIQ" && (
-            <a href="https://github.com/aarushi2006/MeterIQ/pull/8">
-              Forecasting fix ↗
+            <a href="https://github.com/aarushi2006/MeterIQ/pull/10">
+              Benchmark PR ↗
             </a>
           )}
         </div>
