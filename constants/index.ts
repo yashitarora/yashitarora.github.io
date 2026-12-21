@@ -52,9 +52,9 @@ export const PROJECTS: readonly PortfolioProject[] = [
     category: "Full-stack analytics · Team project",
     description: "I fixed forecast leakage and built customer billing APIs for our team’s platform. I compared four methods on 363,562 historical intervals across 81 meters. The last reading had the lowest MAE (1.829 Wh). Ridge regression had the lowest RMSE (5.516 Wh).",
     verification: {
-      result: "120 tests passed",
-      report: "https://github.com/aarushi2006/MeterIQ/actions/runs/49016513945",
-      description: "84 ML tests, 24 backend tests and 12 desktop and mobile browser tests.",
+      result: "187 tests passed",
+      report: "https://github.com/aarushi2006/MeterIQ/actions/runs/49262386310",
+      description: "100 ML tests, 31 backend tests and 56 desktop and mobile browser tests.",
       additionalCheck: {
         label: "Historical comparison",
         href: "https://github.com/aarushi2006/MeterIQ/blob/master/FORECAST_PREVIEW.md",
@@ -69,7 +69,12 @@ export const PROJECTS: readonly PortfolioProject[] = [
   {
     title: "MedLens",
     category: "Applied ML · Research collaboration",
-    description: "Contributed to model training and evaluation for a research prototype studying kidney injury and related outcomes. Our team evaluated seven independent logistic regression models across three separate cohorts.",
+    description: "I helped train and evaluate seven logistic regression models across three cohorts. For the 14-day kidney injury progression model, I wrote a script to reproduce all 601 predictions on the historical test set.",
+    verification: {
+      result: "View the evaluation PR",
+      report: "https://github.com/aarushi2006/MedLens/pull/1",
+      description: "The reproduced scores were 0.616 ROC-AUC and 0.274 F1. The historical test set included 81 positive cases.",
+    },
     stack: "Python · scikit-learn · Streamlit",
     image: "/projects/medlens.png",
     imageAlt: "Illustration of three independent research cohorts",
