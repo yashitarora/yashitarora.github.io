@@ -36,3 +36,24 @@ test("first activation opens a working search while app scripts are delayed", as
     await page.unrouteAll({ behavior: "wait" });
   }
 });
+
+test("each project opens its own website and retains its repository", async ({ page }) => {
+  await page.goto("/");
+  const sites = {
+    MeterIQ: "https://meter-iq.vercel.app/",
+    MedLens: "https://medlens-ka5bhatjfnrgb5akmhhddv.streamlit.app/",
+    CampusFind: "https://yashitarora.github.io/campusfind-showcase/",
+    CompliScan: "https://compliscan-app.vercel.app/",
+  };
+  for (const [title, url] of Object.entries(sites)) {
+    const card = page.locator(`article#${title.toLowerCase()}`);
+    const website = card.getByRole("link", { name: `Open ${title} website` });
+    await expect(website).toHaveAttribute("href", url);
+    await expect(card.getByRole("link", { name: /Repository/ })).toBeVisible();
+    await website.focus();
+    await expect(website).toBeFocused();
+    const box = await website.boundingBox();
+    expect(box.x).toBeGreaterThanOrEqual(0);
+    expect(box.x + box.width).toBeLessThanOrEqual(page.viewportSize().width);
+  }
+});

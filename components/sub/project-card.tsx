@@ -29,7 +29,7 @@ export const ProjectCard = ({ project }: { project: PortfolioProject }) => (
       )}
       {project.website && (
         <a className="button-primary mt-1 w-fit rounded-md px-3 py-2 text-sm font-semibold text-white" href={project.website}>
-          Visit CampusFind website
+          Visit {project.title} website
         </a>
       )}
       {project.link && <a className="mt-auto w-fit pt-1 text-sm text-purple-200 underline" href={project.link}>View {project.title} on GitHub</a>}

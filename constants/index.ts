@@ -78,6 +78,7 @@ export const PROJECTS: readonly PortfolioProject[] = [
     stack: "Python · scikit-learn · Streamlit",
     image: "/projects/medlens.png",
     imageAlt: "Illustration of three independent research cohorts",
+    website: "https://medlens-ka5bhatjfnrgb5akmhhddv.streamlit.app/",
     link: "https://github.com/aarushi2006/MedLens",
   },
   {
@@ -107,6 +108,7 @@ export const PROJECTS: readonly PortfolioProject[] = [
     stack: "PaddleOCR · Computer vision · Rule-based validation",
     image: "/projects/compliscan.png",
     imageAlt: "Illustration of a scanner reading a package label",
+    website: "https://compliscan-app.vercel.app/",
     link: "https://github.com/sawaransh/CompliScan",
   },
 ];

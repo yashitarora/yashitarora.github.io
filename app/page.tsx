@@ -48,7 +48,7 @@ function Project({ project }: { project: PortfolioProject }) {
               ML preview · No login ↗
             </a>
           )}
-          {project.website && <a href={project.website}>Open website ↗</a>}
+          {project.website && <a href={project.website} aria-label={`Open ${project.title} website`}>Open website ↗</a>}
           {project.link && <a href={project.link}>Repository ↗</a>}
           {project.title === "MeterIQ" && (
             <a href="https://github.com/aarushi2006/MeterIQ/pull/8">
