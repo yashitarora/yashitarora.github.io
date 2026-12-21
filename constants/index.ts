@@ -69,11 +69,15 @@ export const PROJECTS: readonly PortfolioProject[] = [
   {
     title: "MedLens",
     category: "Applied ML · Research collaboration",
-    description: "I helped train and evaluate seven logistic regression models across three cohorts. For the 14-day kidney injury progression model, I wrote a script to reproduce all 601 predictions on the historical test set.",
+    description: "I compared 13 model configurations for predicting acute kidney injury progression within 14 days. To guard against data leakage, I grouped identical profiles and fit preprocessing only on training folds.",
     verification: {
-      result: "View the evaluation PR",
-      report: "https://github.com/aarushi2006/MedLens/pull/1",
-      description: "The reproduced scores were 0.616 ROC-AUC and 0.274 F1. The historical test set included 81 positive cases.",
+      result: "12 tests passed",
+      report: "https://github.com/aarushi2006/MedLens/actions/runs/50744174915",
+      description: "On 601 historical test records, refitting logistic regression raised F1 from 0.274 to 0.292. ROC-AUC stayed near 0.616.",
+      additionalCheck: {
+        label: "Model comparison PR",
+        href: "https://github.com/aarushi2006/MedLens/pull/2",
+      },
     },
     stack: "Python · scikit-learn · Streamlit",
     image: "/projects/medlens.png",
